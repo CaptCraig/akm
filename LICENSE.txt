@@ -25,7 +25,8 @@ Not covered by this notice:
 - The historical and scientific facts the Work presents, including gear tooth
   counts and cycle ratios from published research (Freeth et al., 2006, 2021;
   Iversen, 2017).
-- three.js, loaded from its CDN under its own MIT license.
+- three.js (the lib folder), copyright the three.js authors, MIT license;
+  see lib/three-LICENSE.txt.
 
 THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
