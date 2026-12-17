@@ -1,0 +1,33 @@
+Antikythera mechanism — an interactive gear-train replica set to any date
+Copyright (c) 2026 Craig H. Nelson. All rights reserved.
+
+Author:  Craig H. Nelson
+Site:    https://captcraig.net
+GitHub:  https://github.com/CaptCraig
+
+This page's design, code, text, and artwork (the "Work") are the creation of
+Craig H. Nelson, authored in 2026.
+
+ALL RIGHTS RESERVED.
+
+No permission is granted to any person to copy, use, modify, merge, publish,
+distribute, sublicense, host, or sell the Work or any portion of it, in any
+form, by any means, without the prior written permission of the author.
+
+Viewing the Work in a web browser as served from the author's website is
+permitted. Saving, extracting, or reusing its source code, in whole or in
+part, is not.
+
+Not covered by this notice:
+- fragA.jpg, a photograph of Fragment A of the Antikythera mechanism
+  (National Archaeological Museum, Athens), by Marsyas, licensed CC BY 2.5
+  (https://creativecommons.org/licenses/by/2.5/), via Wikimedia Commons.
+- The historical and scientific facts the Work presents, including gear tooth
+  counts and cycle ratios from published research (Freeth et al., 2006, 2021;
+  Iversen, 2017).
+- three.js, loaded from its CDN under its own MIT license.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR THE
+USE OR OTHER DEALINGS IN THE WORK.
